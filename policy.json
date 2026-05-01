@@ -1,0 +1,40 @@
+{
+    "rules": [
+        {
+            "src": "00:00:00:00:00:01",
+            "dst": "00:00:00:00:00:04",
+            "action": "allow",
+            "description": "Admin Workstation (h1) to Data Server (h4)- Full Access"
+        },
+        {
+            "src": "00:00:00:00:00:04",
+            "dst": "00:00:00:00:00:01",
+            "action": "allow",
+            "description": "Data Server (h4) to Admin (h1) - Response Traffic"
+        },
+        {
+            "src": "00:00:00:00:00:02",
+            "dst": "00:00:00:00:00:04",
+            "action": "allow",
+            "description": "Employee Workstation (h2) to Data Server (h4) - Read Only Access"
+        },
+        {
+            "src": "00:00:00:00:00:04",
+            "dst": "00:00:00:00:00:02",
+            "action": "allow",
+            "description": "Data Server (h4) to Employee (h2) - Response Traffic"
+        },
+        {
+            "src": "00:00:00:00:00:01",
+            "dst": "00:00:00:00:00:02",
+            "action": "allow",
+            "description": "Admin (h1) to Employee (h2)"
+        },
+        {
+            "src": "00:00:00:00:00:02",
+            "dst": "00:00:00:00:00:01",
+            "action": "allow",
+            "description": "Employee (h2) to Admin (h1) - Response Traffic"
+        }
+    ]
+}
